@@ -1,0 +1,48 @@
+{
+ "repo": "3300-camping-apis-for-agents-by-agentpopulation",
+ "title": "Camping API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3326,
+ "unique_urls": 3326,
+ "services": 903,
+ "formats": {
+  "json": 3143,
+  "xml": 37,
+  "geojson": 54,
+  "csv": 92
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 1773,
+  "Government & Open Data": 1122,
+  "Hydrology & Oceans": 102,
+  "Transport & Mobility": 98,
+  "Environment": 80,
+  "Hazards": 59,
+  "Energy": 28,
+  "Statistics & Economy": 27,
+  "Weather & Climate": 15,
+  "Health": 7,
+  "Aviation": 6,
+  "Maritime": 5,
+  "Finance": 3,
+  "Science": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `camp, campground, campgrounds, camping`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Camping_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3326
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
